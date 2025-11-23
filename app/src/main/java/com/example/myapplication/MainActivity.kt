@@ -254,7 +254,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun deleteExpense(position: Int, totalText: TextView) {
         val expenseText = expensesList[position]
-        val amount = extractAmount(expenseText) // Используем нашу новую функцию
+        val amount = extractAmount(expenseText)
 
         totalAmount -= amount
         expensesList.removeAt(position)
